@@ -1,0 +1,497 @@
+{
+ "title": "Amateurs and Claude may have found a tiny world",
+ "v2": {
+  "world": "c",
+  "palette": "teal",
+  "number": 32,
+  "kicker": "ABOUT AI",
+  "footer": "HELPER OR FINDER"
+ },
+ "hook": "FIFTY BILLION TRIES. ONE HIT.",
+ "voice": "af_heart",
+ "audio": {
+  "music": "upbeat",
+  "sfx": "foley"
+ },
+ "end_tail": 1.2,
+ "scenes": [
+  {
+   "kind": "headline",
+   "lines": [
+    "Fifty billion tries. One hit.",
+    "And that hit might be... a tiny new world."
+   ],
+   "params": {
+    "lines": [
+     {
+      "text": "FIFTY BILLION",
+      "size": 125
+     },
+     {
+      "text": "TRIES.",
+      "size": 125
+     },
+     {
+      "text": "ONE HIT.",
+      "color": "acc",
+      "size": 125
+     }
+    ],
+    "underline": 2,
+    "y": 170,
+    "beats": [
+     {
+      "prop": "dice",
+      "label": "SO MANY TRIES",
+      "move": "drop",
+      "t": 0.1
+     },
+     {
+      "prop": "magnifier",
+      "label": "ONE HIT",
+      "move": "slide",
+      "cue": "hit"
+     },
+     {
+      "prop": "arrow",
+      "label": "AND THAT HIT?",
+      "move": "pop",
+      "cue": "might"
+     },
+     {
+      "prop": "coin",
+      "label": "TINY WORLD?",
+      "move": "pop",
+      "cue": "world"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "stage",
+   "lines": [
+    "Who found it? Three tech people. Not pro astronomers.",
+    "They had public telescope pictures, and Claude, an AI."
+   ],
+   "params": {
+    "beats": [
+     {
+      "prop": "magnifier",
+      "label": "WHO FOUND IT?",
+      "move": "pop",
+      "t": 0.2
+     },
+     {
+      "prop": "gear",
+      "label": "THREE TECH PEOPLE",
+      "move": "slide",
+      "cue": "tech"
+     },
+     {
+      "prop": "warning",
+      "label": "NOT PRO ASTRONOMERS",
+      "move": "pop",
+      "cue": "pro"
+     },
+     {
+      "prop": "document",
+      "label": "PUBLIC PICTURES",
+      "move": "drop",
+      "cue": "public"
+     },
+     {
+      "prop": "bubble",
+      "label": "PLUS CLAUDE",
+      "move": "slide",
+      "cue": "Claude"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "stage",
+   "lines": [
+    "Claude helped write the code. The mission? Hunt for slow, faint dots way out there."
+   ],
+   "params": {
+    "beats": [
+     {
+      "prop": "cursor",
+      "label": "WRITING CODE",
+      "move": "drop",
+      "t": 0.2
+     },
+     {
+      "prop": "arrow",
+      "label": "THE HUNT",
+      "move": "slide",
+      "cue": "mission"
+     },
+     {
+      "prop": "magnifier",
+      "label": "FAINT DOTS",
+      "move": "pop",
+      "cue": "faint"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "stage",
+   "lines": [
+    "And they spotted one. Exciting, right?",
+    "But here's the catch. Older pictures showed... nothing. For a week."
+   ],
+   "params": {
+    "beats": [
+     {
+      "prop": "check",
+      "label": "SPOTTED ONE",
+      "move": "pop",
+      "t": 0.2
+     },
+     {
+      "prop": "bubble",
+      "label": "EXCITING",
+      "move": "slide",
+      "cue": "Exciting"
+     },
+     {
+      "prop": "warning",
+      "label": "THE CATCH",
+      "move": "pop",
+      "cue": "catch"
+     },
+     {
+      "prop": "document",
+      "label": "OLD PICTURES",
+      "move": "drop",
+      "cue": "Older"
+     },
+     {
+      "prop": "lock",
+      "label": "NOTHING THERE",
+      "move": "pop",
+      "cue": "nothing"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "stage",
+   "lines": [
+    "Turns out, their orbit math had a bug.",
+    "And a newer Claude model... caught it."
+   ],
+   "params": {
+    "beats": [
+     {
+      "prop": "gear",
+      "label": "ORBIT MATH",
+      "move": "drop",
+      "t": 0.2
+     },
+     {
+      "prop": "warning",
+      "label": "A BUG",
+      "move": "pop",
+      "cue": "bug"
+     },
+     {
+      "prop": "bubble",
+      "label": "NEWER CLAUDE",
+      "move": "slide",
+      "cue": "newer"
+     },
+     {
+      "prop": "check",
+      "label": "CAUGHT IT",
+      "move": "pop",
+      "cue": "caught"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "counter",
+   "lines": [
+    "With that fixed, they tested about fifty billion possible paths. One matched."
+   ],
+   "params": {
+    "label": "BILLIONS OF PATHS TESTED",
+    "from": 0,
+    "to": 50,
+    "sub": "about 50 billion, one match"
+   }
+  },
+  {
+   "kind": "stat",
+   "lines": [
+    "And suddenly, there it was. Hiding in thirteen old pictures. For years."
+   ],
+   "params": {
+    "small": "IT WAS HIDING IN",
+    "big": "13",
+    "sub": "old telescope images"
+   }
+  },
+  {
+   "kind": "list",
+   "lines": [
+    "So what is it? Maybe six hundred kilometers wide. Twice Pluto's distance, now.",
+    "One lap? Roughly four hundred years."
+   ],
+   "params": {
+    "title": "BEST ESTIMATES",
+    "items": [
+     "ABOUT 590 KM WIDE",
+     "TWICE PLUTO'S DISTANCE",
+     "ONE LAP: ~400 YEARS"
+    ]
+   }
+  },
+  {
+   "kind": "stage",
+   "lines": [
+    "Now, wait. Is it officially a dwarf planet? Not yet.",
+    "A pro astronomer says it's probably real. Its shape? Still unknown."
+   ],
+   "params": {
+    "beats": [
+     {
+      "prop": "warning",
+      "label": "NOW WAIT",
+      "move": "pop",
+      "t": 0.2
+     },
+     {
+      "prop": "document",
+      "label": "OFFICIAL YET?",
+      "move": "drop",
+      "cue": "officially"
+     },
+     {
+      "prop": "lock",
+      "label": "NOT YET",
+      "move": "pop",
+      "cue": "Not"
+     },
+     {
+      "prop": "check",
+      "label": "PROBABLY REAL",
+      "move": "pop",
+      "cue": "astronomer"
+     },
+     {
+      "prop": "dice",
+      "label": "SHAPE UNKNOWN",
+      "move": "slide",
+      "cue": "shape"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "stage",
+   "lines": [
+    "And another expert isn't sure how the AI search really worked.",
+    "He thinks it likely leaned on tools astronomers already built."
+   ],
+   "params": {
+    "beats": [
+     {
+      "prop": "magnifier",
+      "label": "ANOTHER EXPERT",
+      "move": "pop",
+      "t": 0.2
+     },
+     {
+      "prop": "bubble",
+      "label": "HOW, EXACTLY?",
+      "move": "slide",
+      "cue": "sure"
+     },
+     {
+      "prop": "gear",
+      "label": "LIKELY LEANED ON",
+      "move": "drop",
+      "cue": "thinks"
+     },
+     {
+      "prop": "document",
+      "label": "EXISTING TOOLS",
+      "move": "slide",
+      "cue": "tools"
+     }
+    ]
+   }
+  },
+  {
+   "kind": "versus",
+   "lines": [
+    "So, AI finds a planet? Not quite.",
+    "People steered. AI wrote code. And the sky gets the last word."
+   ],
+   "params": {
+    "a": {
+     "label": "THE HYPE",
+     "text": "AI FOUND A PLANET"
+    },
+    "b": {
+     "label": "SO FAR",
+     "text": "A TEAM FOUND A CANDIDATE"
+    }
+   }
+  },
+  {
+   "kind": "finale",
+   "lines": [
+    "Your turn.",
+    "If AI helped you find a new world... what would you name it?"
+   ],
+   "params": {
+    "top": "YOUR NEW WORLD",
+    "accent": "NAME IT",
+    "mark": "eq",
+    "bottom": [
+     "WHAT WOULD",
+     "YOU CALL IT?"
+    ]
+   }
+  }
+ ],
+ "meta": {
+  "slug": "claude-amateurs-dwarf-planet-candidate",
+  "topic": "Three non-professional astronomers used Claude-written code on public Rubin telescope data and found a dwarf planet candidate; not yet recognized",
+  "hook_type": "number_shock",
+  "ending": "loop",
+  "data_sourced": true,
+  "facts": [
+   {
+    "claim": "Three software and AI people, not professional astronomers, used Claude to help write code searching public early Rubin Observatory images",
+    "sources": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "claim": "Older survey images showed no trace for about a week",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "claim": "A newer Claude model spotted a bug in their orbit code",
+    "sources": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "claim": "After the fix about fifty billion possible orbits were tested against old images, with one match",
+    "sources": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "claim": "The object turned up in thirteen older archive images",
+    "sources": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "claim": "Estimated about 590 km wide",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "claim": "Currently about twice as far from the Sun as Pluto",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "claim": "One orbit takes about 410 years",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "claim": "A Rubin astronomer says it is probably real; it is not formally recognized as a dwarf planet",
+    "sources": [
+     1,
+     4,
+     5
+    ]
+   },
+   {
+    "claim": "Its shape is unknown",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "claim": "Another astronomer says it is unclear how the AI search worked and it likely drew on existing open-source tools",
+    "sources": [
+     0,
+     4,
+     5
+    ]
+   }
+  ],
+  "post": {
+   "title": "Fifty billion tries, one hit: a possible new tiny world",
+   "tiktok_caption": "Three non-astronomers, public telescope pictures and Claude. They may have found a dwarf planet. Not official yet. What would you name it?",
+   "yt_caption": "Three amateurs used Claude to help search public Rubin Observatory images and found a dwarf planet candidate. It is not officially recognized yet. Here is what the AI did, and what is still unknown.",
+   "pinned_comment": "If AI helped you find a new world, what would you name it?",
+   "hashtags": [
+    "#AI",
+    "#FredsDesk",
+    "#AINews",
+    "#Space",
+    "#Astronomy",
+    "#Claude",
+    "#Science"
+   ],
+   "sources": [
+    {
+     "name": "MadRobot: possible dwarf planet in old telescope images",
+     "url": "https://madrobot.blog/2026/11/30/claude-dwarf-planet-candidate-rubin-amateurs/"
+    },
+    {
+     "name": "AI Weekly: amateurs use Claude in Rubin data",
+     "url": "https://aiweekly.co/alerts/amateurs-use-claude-to-spot-candidate-dwarf-planet-in-rubin-data"
+    },
+    {
+     "name": "CellCog: Claude helped find a dwarf planet candidate",
+     "url": "https://cellcog.ai/blog/claude-dwarf-planet-candidate/"
+    },
+    {
+     "name": "Felipe Ferreira: daily news",
+     "url": "https://felipeferreira.net/2026/11/30/daily-news-2026-11-30/"
+    },
+    {
+     "name": "explainx.ai: dwarf planet candidate",
+     "url": "https://explainx.ai/blog/amateurs-claude-dwarf-planet-candidate-rubin-observatory-data-wolk-farritor-depue-2026"
+    },
+    {
+     "name": "The Daily Scrum News: candidate dwarf planet",
+     "url": "https://www.thedailyscrumnews.com/amateur-astronomers-using-artificial-intelligence-find-candidate-dwarf-planet-in-public-telescope-data/"
+    }
+   ]
+  }
+ }
+}
